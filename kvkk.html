@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MonoDeck — 6698 Sayılı KVKK Aydınlatma Metni</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: #111214; color: #f3f1ec; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.7; }
+    h1, h2 { font-weight: 600; letter-spacing: -0.02em; }
+    h1 { color: #f59e0b; font-size: 1.75rem; }
+    h2 { margin-top: 2rem; font-size: 1.15rem; color: #f3f1ec; }
+    p, li { color: #c4c7cf; }
+    .meta { font-family: ui-monospace, monospace; font-size: 0.85rem; color: #8e939d; }
+    a { color: #f59e0b; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; display: flex; gap: 20px; }
+  </style>
+</head>
+<body>
+  <div class="meta">MONODECK // 6698 SAYILI KVKK AYDINLATMA METNİ · KASIM 2026</div>
+  <h1>Kişisel Verilerin Korunması Hakkında Aydınlatma Metni</h1>
+  <p>Bu aydınlatma metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("<strong>KVKK</strong>") Madde 10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ kapsamında, <strong>MonoDeck</strong> iOS uygulamasının veri sorumlusu sıfatıyla geliştiricisi <strong>Ufuk Ertemur</strong> tarafından hazırlanmıştır.</p>
+
+  <h2>1. Veri Sorumlusu ve İletişim</h2>
+  <p>Veri Sorumlusu: Ufuk Ertemur · E-posta: <a href="mailto:ufukertemur@outlook.com">ufukertemur@outlook.com</a></p>
+
+  <h2>2. Çevrimdışı Çalışma ve Sunucusuz Mimari</h2>
+  <p>MonoDeck hesap açma zorunluluğu olmadan %100 cihaz içi (offline-first) olarak tasarlanmıştır. Uygulamada hiçbir analitik SDK, üçüncü taraf takip aracı, reklam tanımlayıcısı (IDFA) veya uzak veri tabanı sunucusu bulunmaz. Kişisel verileriniz yurt içi veya yurt dışındaki herhangi bir sunucuya <strong>aktarılmaz</strong>.</p>
+
+  <h2>3. Cihaz İçinde İşlenen Tercih Verileri ve Hukuki Sebep</h2>
+  <ul>
+    <li>Seçilen kaset teması, özel kaset etiketi, zamanlayıcı süresi ve ortam sesi mikseri tercihleri yalnızca iPhone'unuzun korumalı sandbox alanı (<code>UserDefaults</code>) içinde tutulur.</li>
+    <li>Tamamladığınız odak seanslarına ait tarih, süre ve kaldırma sayısı (Seans Damgaları) cihazınızda yerel olarak saklanır.</li>
+    <li><strong>Hukuki Sebep (KVKK m.5/2-c):</strong> Uygulamanın temel odak zamanlayıcı ve damga arşivi işlevlerinin doğrudan kullanıcı cihazında sunulabilmesi (sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması).</li>
+  </ul>
+
+  <h2>4. İsteğe Bağlı Sistem İzinleri (KVKK m.5/1 Açık Rıza)</h2>
+  <ul>
+    <li><strong>Bildirimler ve Canlı Etkinlikler (Dynamic Island):</strong> Yalnızca kullanıcının talebi/onayıyla seans bitişi, mola ve yüzüstü odak uyarılarını göstermek amacıyla yerel bildirim oluşturur; dilediğiniz an uygulama içindeki <em>İzinler</em> panelinden veya iOS Ayarlar'dan kapatılabilir.</li>
+    <li><strong>Hareket Sensörü (CoreMotion):</strong> İsteğe bağlı "yüzüstü koy kilitlensin" özelliği için yalnızca telefonun masaya dönüklüğü geçici olarak RAM üzerinde kontrol edilir; hiçbir hareket verisi kaydedilmez.</li>
+    <li><strong>Ses Motoru (AVFoundation):</strong> Mikrofon izni kesinlikle istenmez; ortam sesleri gerçek zamanlı matematiksel sentezle üretilir.</li>
+  </ul>
+
+  <h2>5. Uygulama İçi Satın Alma ve Abonelikler</h2>
+  <p>MonoDeck Pro abonelikleri ve ömür boyu kilit açma işlemleri yalnızca Apple Inc. (StoreKit) tarafından yönetilir. Geliştirici kredi kartı, T.C. kimlik no veya fatura adresinize erişmez.</p>
+
+  <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+  <p>Kanun'un 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, silinmesini veya yok edilmesini isteme haklarına sahipsiniz. Uygulama içinde <strong>Kaset Çantası &rarr; Gizlilik · KVKK · İzinler &rarr; Tüm Yerel Verilerimi Sil</strong> adımını kullanarak cihazınızdaki tüm yerel kayıtları tek dokunuşla kalıcı olarak silebilir veya yazılı taleplerinizi <a href="mailto:ufukertemur@outlook.com">ufukertemur@outlook.com</a> adresine iletebilirsiniz.</p>
+
+  <footer>
+    <a href="./index.html">Ana Sayfa</a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>
